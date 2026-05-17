@@ -1,0 +1,32 @@
+COMANDOS PARA LEVANTAR EL PROYECTO
+
+1) Copia la carpeta 23 en:
+C:\xampp\htdocs\laravel\23
+
+2) En Git Bash:
+cd /c/xampp/htdocs/laravel/23
+composer install
+npm install
+cp .env.example .env
+php artisan key:generate
+
+3) Configura .env:
+DB_DATABASE=futcontrol
+DB_USERNAME=root
+DB_PASSWORD=
+
+4) Crea la base de datos futcontrol en phpMyAdmin.
+
+5) Ejecuta:
+php artisan migrate:fresh --seed
+php artisan optimize:clear
+
+6) En una terminal:
+npm run dev
+
+7) En otra terminal:
+php artisan serve
+
+Usuarios incluidos por seeder:
+admin@futcontrol.test / 12345678
+leoncio27@gmail.com / leoncio27AMH
